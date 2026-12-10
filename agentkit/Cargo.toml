@@ -13,11 +13,11 @@ anyhow = "1.0.100"
 chrono = { version = "0.4.42", features = ["serde"] }
 cron = "0.15.0"
 serde = { version = "1.0.228", features = ["derive"] }
-serde_json = "1.0.145"
+serde_json = "1.0.157"
 toml = "0.9.8"
 ureq = { version = "3.1.2", features = ["json"] }
 walkdir = "2.5.0"
-rusqlite = { version = "0.32.1", features = ["bundled"], optional = true }
+rusqlite = { version = "0.41.0", default-features = false, features = ["bundled", "ffi-sqlite-wasm-rs"], optional = true }
 
 [dev-dependencies]
 tempfile = "3.23.0"
