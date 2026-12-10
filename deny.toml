@@ -7,6 +7,9 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
+ignore = [
+  { id = "RUSTSEC-2026-0543", reason = "The public scheduling API still uses chrono types. Track the maintenance notice until the API can migrate." },
+]
 # Unmaintained and unsound notices fail only for direct dependencies.
 # Transitive ones are tracked upstream and show up as warnings.
 unmaintained = "workspace"
